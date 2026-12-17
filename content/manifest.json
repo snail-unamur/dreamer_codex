@@ -1,0 +1,477 @@
+{
+  "defaultPage": "accueil",
+  "sections": [
+    {
+      "id": "depart",
+      "title": "Prise en main",
+      "icon": "compass",
+      "items": [
+        {
+          "id": "accueil",
+          "title": "Vue d'ensemble du Projet DREAMER",
+          "shortTitle": "Accueil & Vue d'ensemble",
+          "file": "content/00-accueil.md",
+          "badge": "Guide",
+          "badgeType": "editorial",
+          "duration": "3 min",
+          "projectable": false,
+          "tags": ["accueil", "dreamer", "chronologie", "namur", "n00bi", "noo", "kernel", "m0l0ns"]
+        },
+        {
+          "id": "arg-lexique",
+          "title": "Qu'est-ce qu'un ARG ? Principes & Lexique (14 notions)",
+          "shortTitle": "ARG & Lexique (14 notions)",
+          "file": "content/01-arg-et-lexique.md",
+          "badge": "Lexique",
+          "badgeType": "editorial",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["arg", "lexique", "transmedia", "unfiction", "tinag", "trailhead", "rabbit hole", "breadcrumbs", "red herring", "diegetique", "dead drop", "puppet master", "hive mind", "quatrieme mur"]
+        },
+        {
+          "id": "intergenerationnel-patrimoine",
+          "title": "Patrimoine local & interactions intergénérationnelles",
+          "shortTitle": "Patrimoine & Intergénérationnel",
+          "file": "content/02-patrimoine-et-lien-intergenerationnel.md",
+          "badge": "Médiation",
+          "badgeType": "editorial",
+          "duration": "3 min",
+          "projectable": false,
+          "tags": ["intergenerationnel", "patrimoine", "aines", "grands-parents", "wallon", "folklore", "fracture numerique", "biens communs", "neptun", "numeriques.be"]
+        }
+      ]
+    },
+    {
+      "id": "nooiverse",
+      "title": "Bienvenue dans le Nooiverse",
+      "icon": "globe",
+      "items": [
+        {
+          "id": "nooiverse-bible",
+          "title": "Bienvenue dans le Nooiverse : L'essentiel & Chronologie (v6.1)",
+          "shortTitle": "01. L'essentiel & Chronologie",
+          "file": "content/nooiverse/01-bienvenue-nooiverse.md",
+          "badge": "v6.1",
+          "badgeType": "nooiverse",
+          "duration": "3 min",
+          "projectable": false,
+          "tags": ["nooiverse", "lore", "chronologie", "cycle annuel", "argus", "mnemosyne", "chimera", "codex-0", "dubbelboos", "n00bi", "noo", "kernel", "m0l0ns"]
+        },
+        {
+          "id": "nooiverse-experiences",
+          "title": "Deux expériences complémentaires : SOLO & DIRIGÉE",
+          "shortTitle": "02. SOLO & DIRIGÉE",
+          "file": "content/nooiverse/02-solo-et-dirigee.md",
+          "badge": "Parcours",
+          "badgeType": "nooiverse",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["solo", "dirigee", "huis clos numerique", "vpn", "fact-checking inverse", "7 dossiers", "3 epilogues", "bilan esprit critique", "menterie", "printemps des sciences"]
+        },
+        {
+          "id": "nooiverse-jeunes-chimera",
+          "title": "Montée en tension : Pivot Jeunes (n00bi / NOO²) & Pillage CHIMERA",
+          "shortTitle": "03. Pivot Jeunes, NOO² & CHIMERA",
+          "file": "content/nooiverse/03-pivot-jeunes-noo2-et-chimera.md",
+          "badge": "Enjeux",
+          "badgeType": "nooiverse",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["jeunes", "mineurs", "n00bi", "noo2", "nounou", "care", "ladbible", "chimera", "fonds delbrouck", "bateliers", "numerisation destructive", "dilemme"]
+        },
+        {
+          "id": "nooiverse-personnages",
+          "title": "Galerie des 8 Personnages & Fractures internes",
+          "shortTitle": "04. Les 8 Personnages",
+          "file": "content/nooiverse/04-galerie-personnages.md",
+          "badge": "Profils",
+          "badgeType": "nooiverse",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["personnages", "adrien delvaux", "dad", "grand mentor", "claire vandenberghe", "thomas lemaire", "eleanor vance", "whitefield", "sara bellarbi", "guetteur", "damien delcourt", "sapeur", "julien pirotte", "fifre", "helene marchal", "cercle des quarante"]
+        },
+        {
+          "id": "nooiverse-leaks",
+          "title": "Dossier des 4 Leaks internes de NOO (Artefacts jouables)",
+          "shortTitle": "05. Les 4 Leaks NOO",
+          "file": "content/nooiverse/05-dossier-4-leaks-noo.md",
+          "badge": "Leaks",
+          "badgeType": "nooiverse",
+          "duration": "4 artefacts",
+          "projectable": false,
+          "tags": ["leaks", "artefacts", "fonds delbrouck", "claire vandenberghe", "whitefield", "noo2", "nounou", "thomas lemaire", "matelote.sync", "menterie-seed"]
+        },
+        {
+          "id": "nooiverse-code-opsec-folklore",
+          "title": "Code secret OPSEC, Culture numérique & Pont EMI",
+          "shortTitle": "06. Code OPSEC & Culture num.",
+          "file": "content/nooiverse/06-code-opsec-et-culture-numerique.md",
+          "badge": "OPSEC",
+          "badgeType": "nooiverse",
+          "duration": "5 min",
+          "projectable": false,
+          "tags": ["opsec", "dlp", "ransomware", "supply chain", "proxy", "vpn", "passphrase", "data poisoning", "backdoor", "data moat", "edge", "dubbelboos", "gw-chiripe", "relay-chwan", "node-chinel", "vault-bateliers", "edge-herbatte", "bout-a-tot.bin", "matelote.sync", "passe-pied.sh", "aredje.py", "menterie-seed"]
+        },
+        {
+          "id": "nooiverse-m0l0ns-lexique",
+          "title": "Bible de langage des m0l0ns : Mentir Vrai & Argot cyber-wallon",
+          "shortTitle": "07. Lexique des m0l0ns",
+          "file": "content/nooiverse/07-lexique-des-m0l0ns.md",
+          "badge": "Cant",
+          "badgeType": "nooiverse",
+          "duration": "5 min",
+          "projectable": false,
+          "tags": ["m0l0ns", "mentir vrai", "cant", "cercle des quarante", "grand mentor", "soupe", "baluchon", "couyonnade", "crahia", "grisou", "rampono", "houppe", "bwes-d'bo", "blanc-moussi", "macrale", "arbalete", "terreau", "eclosion", "lumcon", "ecluse", "colombier", "soufre"]
+        },
+        {
+          "id": "nooiverse-m0l0ns-dialogues",
+          "title": "Dialogues & Intrusions des m0l0ns (SOLO & Logs IRC/Matrix)",
+          "shortTitle": "08. Dialogues & Logs m0l0ns",
+          "file": "content/nooiverse/08-dialogues-et-intrusions-m0l0ns.md",
+          "badge": "Logs",
+          "badgeType": "nooiverse",
+          "duration": "4 logs",
+          "projectable": false,
+          "tags": ["dialogues", "intrusions", "logs", "irc", "matrix", "sara_b", "hanneton_07", "menterie_40", "crahia_null", "terreau_profond", "soupe_populaire", "urgence_fosse", "cercle_des_40", "mentir vrai"]
+        }
+      ]
+    },
+    {
+      "id": "mj",
+      "title": "Manuel Maître du Jeu (ARG)",
+      "icon": "shield",
+      "items": [
+        {
+          "id": "mj-comprendre-arg",
+          "title": "Comprendre l'ARG & la posture TINAG",
+          "shortTitle": "Comprendre l'ARG & TINAG",
+          "file": "content/mj/01-comprendre-arg-tinag.md",
+          "badge": "MJ",
+          "badgeType": "mj",
+          "duration": "Lecture 15 min",
+          "projectable": false,
+          "tags": ["arg", "tinag", "rabbit hole", "puppet mastering", "posture", "bibliographie"]
+        },
+        {
+          "id": "mj-etape-1",
+          "title": "Étape 1 — Dissémination (Flyers & Affiches)",
+          "shortTitle": "Étape 1 : Dissémination",
+          "file": "content/mj/03-etape-1-dissemination.md",
+          "badge": "In-Game",
+          "badgeType": "ingame",
+          "duration": "Amorce continue",
+          "projectable": false,
+          "tags": ["etape 1", "flyers", "affiches", "rumeurs", "fausses informations", "rabbit hole", "in-game"]
+        },
+        {
+          "id": "mj-etape-2",
+          "title": "Étape 2 — Test bêta de n00bi en atelier",
+          "shortTitle": "Étape 2 : Test bêta n00bi",
+          "file": "content/mj/04-etape-2-beta-test-classe.md",
+          "badge": "In-Game",
+          "badgeType": "ingame",
+          "duration": "45–60 min",
+          "projectable": false,
+          "tags": ["etape 2", "n00bi", "beta test", "donnees personnelles", "concours", "edtech", "in-game"]
+        },
+        {
+          "id": "mj-etape-3",
+          "title": "Étape 3 — Annonce de la sélection (Namur)",
+          "shortTitle": "Étape 3 : Annonce sélection",
+          "file": "content/mj/05-etape-3-annonce-selection.md",
+          "badge": "In-Game",
+          "badgeType": "ingame",
+          "duration": "15–20 min",
+          "projectable": false,
+          "tags": ["etape 3", "annonce", "concours", "printemps des sciences", "namur", "autorisations", "in-game"]
+        },
+        {
+          "id": "mj-etape-4",
+          "title": "Étape 4 — Expérience de terrain à Namur",
+          "shortTitle": "Étape 4 : Terrain à Namur",
+          "file": "content/mj/06-etape-4-terrain-namur.md",
+          "badge": "In-Game",
+          "badgeType": "ingame",
+          "duration": "Demi-journée (Printemps)",
+          "projectable": false,
+          "tags": ["etape 4", "namur", "citadelle", "mobile", "hacktivistes", "kernel", "dilemme", "resealing", "poison pill", "open codex", "in-game"]
+        },
+        {
+          "id": "mj-crise-ethique",
+          "title": "Gestion des doutes, imprévus & cadre éthique",
+          "shortTitle": "Doutes, Crises & Éthique",
+          "file": "content/mj/07-gestion-crise-et-ethique.md",
+          "badge": "MJ",
+          "badgeType": "mj",
+          "duration": "Boîte à outils",
+          "projectable": false,
+          "tags": ["doutes", "spoil", "panique", "crise", "coordination", "responsables legaux", "rgpd", "ethique", "faq"]
+        }
+      ]
+    },
+    {
+      "id": "emi",
+      "title": "Pédagogie EMI & Citoyenneté",
+      "icon": "book",
+      "items": [
+        {
+          "id": "emi-etape-5-debrief",
+          "title": "Étape 5 — Séance de débriefing hors-jeu",
+          "shortTitle": "Étape 5 : Débriefing hors-jeu",
+          "file": "content/emi/01-etape-5-debriefing-hors-jeu.md",
+          "badge": "Hors-Jeu",
+          "badgeType": "horsjeu",
+          "duration": "45–60 min",
+          "projectable": false,
+          "tags": ["etape 5", "debriefing", "hors-jeu", "drapeaux rouges", "decompression", "revelation"]
+        },
+        {
+          "id": "emi-module-1",
+          "title": "Module 1 — Décoder le discours Tech & IA",
+          "shortTitle": "Module 1 : Discours Tech & IA",
+          "file": "content/emi/02-module-1-discours-ia-bigtech.md",
+          "badge": "EMI",
+          "badgeType": "emi",
+          "duration": "45–60 min",
+          "projectable": false,
+          "tags": ["anthropomorphisme", "eliza", "ethics washing", "greenwashing", "ecologie", "souverainete", "redacteur en chef"]
+        },
+        {
+          "id": "emi-module-2",
+          "title": "Module 2 — Données, Digital Labor & EdTech",
+          "shortTitle": "Module 2 : Données & EdTech",
+          "file": "content/emi/03-module-2-donnees-edtech-digital-labor.md",
+          "badge": "EMI",
+          "badgeType": "emi",
+          "duration": "45–60 min",
+          "projectable": false,
+          "tags": ["vie privee", "rgpd", "digital labor", "travail du clic", "consentement", "mineurs", "edtech", "open source", "gouvernance"]
+        },
+        {
+          "id": "emi-module-3",
+          "title": "Module 3 — Profilage, biais & sécurité de l'IA",
+          "shortTitle": "Module 3 : Algorithmes & Biais",
+          "file": "content/emi/04-module-3-algorithmes-profilage-biais.md",
+          "badge": "EMI",
+          "badgeType": "emi",
+          "duration": "45–60 min",
+          "projectable": false,
+          "tags": ["profilage", "nudging", "libre arbitre", "bulles de filtre", "biais", "backdoor", "data poisoning", "deepfakes", "droits d'auteur"]
+        },
+        {
+          "id": "emi-module-4",
+          "title": "Module 4 — Complotisme & lanceurs d'alerte",
+          "shortTitle": "Module 4 : Complotisme & Alerte",
+          "file": "content/emi/05-module-4-complotisme-lanceurs-alerte.md",
+          "badge": "EMI",
+          "badgeType": "emi",
+          "duration": "45–60 min",
+          "projectable": false,
+          "tags": ["complotisme", "qanon", "lanceur d'alerte", "whistleblower", "3 verrous", "lecture laterale", "fatigue informationnelle", "fabrique du doute"]
+        },
+        {
+          "id": "emi-matrice-biblio",
+          "title": "Matrice Référentiels FWB/UE & Bibliographie",
+          "shortTitle": "Référentiels & Bibliographie",
+          "file": "content/emi/06-matrice-referentiels-bibliographie.md",
+          "badge": "Références",
+          "badgeType": "emi",
+          "duration": "Index complet",
+          "projectable": false,
+          "tags": ["bibliographie", "csem", "media animation", "citoyens numeriques", "unesco", "conseil de l'europe", "ai act", "dsa", "clemi", "cor"]
+        }
+      ]
+    },
+    {
+      "id": "folklore",
+      "title": "Encyclopédie du folklore régional mobilisé",
+      "icon": "book",
+      "items": [
+        {
+          "id": "folklore-molons",
+          "title": "Les 40 Molons, Moncrabeau, les Chwans & l'esprit satirique",
+          "shortTitle": "Molons, Moncrabeau & Chwans",
+          "file": "content/folklore/01-molons-moncrabeau-et-tradition-satirique.md",
+          "badge": "Folklore",
+          "badgeType": "folklore",
+          "duration": "Notice",
+          "projectable": false,
+          "tags": ["folklore", "namur", "molons", "moncrabeau", "hurluberluche", "roi des menteurs", "chwans", "djoseph", "francwes", "relis namurwes", "cahiers wallons", "chimera"]
+        },
+        {
+          "id": "folklore-namur",
+          "title": "Grandes traditions vivantes de Namur et de sa province",
+          "shortTitle": "Traditions vivantes de Namur",
+          "file": "content/folklore/02-traditions-vivantes-namur.md",
+          "badge": "Folklore",
+          "badgeType": "folklore",
+          "duration": "Notice",
+          "projectable": false,
+          "tags": ["folklore", "namur", "echasseurs", "melans", "avresses", "unesco", "fetes de wallonie", "bia bouquet", "masuis", "cotelis", "alfers", "caracole", "marches", "entre-sambre-et-meuse", "chinels", "fosses-la-ville"]
+        },
+        {
+          "id": "folklore-sources",
+          "title": "Patrimoine wallon, numérisation ouverte & sources",
+          "shortTitle": "Archives & Répertoire des sources",
+          "file": "content/folklore/03-patrimoine-wallon-archives-et-sources.md",
+          "badge": "Sources",
+          "badgeType": "folklore",
+          "duration": "21 ressources",
+          "projectable": false,
+          "tags": ["folklore", "sources", "bibliographie", "folknam", "neptun", "guetteur wallon", "san", "agatha", "connaitre la wallonie", "numeriques.be", "vie wallonne", "binche", "ath", "belgicapress", "kbr", "sllw", "objectif plumes", "numerisation destructive"]
+        }
+      ]
+    },
+    {
+      "id": "fiches",
+      "title": "Fiches Outils EMI (Projetables)",
+      "icon": "projector",
+      "items": [
+        {
+          "id": "fiche-tech-ia",
+          "title": "Fiche outil — Décoder le discours Tech & IA",
+          "shortTitle": "01. Discours Tech & IA",
+          "file": "content/fiches/01-grille-decoder-tech-ia.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (45–60 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "grille", "tech", "ia", "ethics washing", "greenwashing", "redacteur en chef"]
+        },
+        {
+          "id": "fiche-3-verrous",
+          "title": "Fiche outil — 3 verrous de vérification & Fabrique du doute",
+          "shortTitle": "02. 3 Verrous & Fabrique du doute",
+          "file": "content/fiches/02-fiche-3-verrous-verification.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (45–60 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "3 verrous", "lecture laterale", "lanceur d'alerte", "complotisme", "fabrique du doute"]
+        },
+        {
+          "id": "fiche-anthropomorphisme",
+          "title": "Fiche outil — Anthropomorphisme & effet ELIZA",
+          "shortTitle": "03. Anthropomorphisme & ELIZA",
+          "file": "content/fiches/04-anthropomorphisme-et-effet-eliza.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (30 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "anthropomorphisme", "eliza", "conscience", "manipulation affective", "chatbots"]
+        },
+        {
+          "id": "fiche-ecologie-souverainete",
+          "title": "Fiche outil — Écologie de l'IA & Souveraineté numérique",
+          "shortTitle": "04. Écologie IA & Souveraineté",
+          "file": "content/fiches/05-ecologie-ia-et-souverainete-numerique.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (30 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "sobriete", "ecologie", "eau", "energie", "greenwashing", "souverainete", "autonomie"]
+        },
+        {
+          "id": "fiche-vie-privee-edtech",
+          "title": "Fiche outil — Vie privée, Digital Labor & EdTech",
+          "shortTitle": "05. Vie privée, Digital Labor & EdTech",
+          "file": "content/fiches/06-vie-privee-digital-labor-et-edtech.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (45 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "vie privee", "rgpd", "digital labor", "travail du clic", "consentement", "mineurs", "edtech", "gouvernance"]
+        },
+        {
+          "id": "fiche-profilage-bulles",
+          "title": "Fiche outil — Profilage prédictif, Nudging & Bulles de filtre",
+          "shortTitle": "06. Profilage, Nudging & Bulles",
+          "file": "content/fiches/07-profilage-nudging-et-bulles-de-filtre.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (35 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "profilage", "nudging", "libre arbitre", "bulles de filtre", "chambres d'echo", "biais", "dsa"]
+        },
+        {
+          "id": "fiche-deepfakes-securite",
+          "title": "Fiche outil — Droits d'auteur, Deepfakes & Sécurité des IA",
+          "shortTitle": "07. Deepfakes, Auteurs & Backdoors",
+          "file": "content/fiches/08-droits-auteur-deepfakes-et-securite-ia.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (30 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "droits d'auteur", "scraping", "deepfakes", "backdoor", "data poisoning", "hallucinations", "securite ia"]
+        },
+        {
+          "id": "fiche-complotisme-fatigue-opensource",
+          "title": "Fiche outil — Complotisme, Fatigue info, Alerte & Open Source",
+          "shortTitle": "08. Complotisme, Alerte & Open Source",
+          "file": "content/fiches/09-complotisme-fatigue-info-et-lanceurs-alerte.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (30 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "complotisme", "accelerationnisme", "fatigue informationnelle", "cynisme", "lanceur d'alerte", "whistleblower", "open source", "rgpd"]
+        },
+        {
+          "id": "fiche-patrimoine-folklore",
+          "title": "Fiche outil — Patrimoine, Numérisation destructive & Folklore",
+          "shortTitle": "09. Patrimoine & Folklore",
+          "file": "content/fiches/12-patrimoine-numerisation-destructive-et-folklore.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Projetable (40 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "patrimoine", "numerisation destructive", "archives", "oeuvres indisponibles", "folklore", "memoire collective", "guerre informationnelle"]
+        },
+        {
+          "id": "fiche-memento-droits",
+          "title": "Fiche outil — Mémento : Droits citoyens numériques (BE / UE)",
+          "shortTitle": "10. Mémento Droits (RGPD, AI Act, DSA)",
+          "file": "content/fiches/10-memento-droits-citoyens-numeriques.md",
+          "badge": "Outil",
+          "badgeType": "student",
+          "duration": "Aide-mémoire",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche outil", "projetable", "memento", "rgpd", "ai act", "dsa", "directive", "lanceurs d'alerte", "citoyens numeriques", "apd"]
+        },
+        {
+          "id": "fiche-drapeaux-rouges",
+          "title": "Fiche outil — Débriefing : Drapeaux rouges & Conseil Numérique",
+          "shortTitle": "11. Débrief : Drapeaux rouges",
+          "file": "content/fiches/03-grille-drapeaux-rouges-debrief.md",
+          "badge": "Post-Jeu",
+          "badgeType": "horsjeu",
+          "duration": "Projetable (Post-jeu)",
+          "projectable": true,
+          "publicStudent": false,
+          "tags": ["fiche outil", "projetable", "debriefing", "drapeaux rouges", "conseil numerique", "post-jeu"]
+        },
+        {
+          "id": "fiche-4-responsabilites",
+          "title": "Fiche outil — Débriefing : Le procès des 4 responsabilités",
+          "shortTitle": "12. Débrief : 4 Responsabilités",
+          "file": "content/fiches/11-proces-des-4-responsabilites-debrief.md",
+          "badge": "Post-Jeu",
+          "badgeType": "horsjeu",
+          "duration": "Projetable (Post-jeu)",
+          "projectable": true,
+          "publicStudent": false,
+          "tags": ["fiche outil", "projetable", "debriefing", "4 responsabilites", "tribunal", "4e voie", "noo", "kernel", "structures", "post-jeu"]
+        }
+      ]
+    }
+  ]
+}
